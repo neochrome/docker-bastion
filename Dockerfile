@@ -1,4 +1,4 @@
-FROM alpine:3.24.4
+FROM alpine:3.25.1
 ENV LOG_LEVEL=INFO
 
 LABEL \
